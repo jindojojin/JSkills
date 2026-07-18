@@ -1,0 +1,78 @@
+<mxfile host="Electron" agent="OpenCode">
+  <diagram id="sequence-diagram-template" name="Template">
+    <mxGraphModel dx="798" dy="495" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="router" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&lt;b&gt;Router&lt;/b&gt;" vertex="1">
+          <mxGeometry height="500" width="100" x="270" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="router-activation" parent="router" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="410" width="10" x="45" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="router-self-activation" parent="router" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="40" width="10" x="55" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="service" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&lt;b&gt;Service&lt;/b&gt;" vertex="1">
+          <mxGeometry height="500" width="100" x="490" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="service-activation" parent="service" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="55" width="10" x="45" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="repository" parent="1" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="&lt;b&gt;Repository&lt;/b&gt;" vertex="1">
+          <mxGeometry height="500" width="100" x="690" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="repository-activation" parent="repository" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" value="" vertex="1">
+          <mxGeometry height="50" width="10" x="45" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="external-dispatch" edge="1" parent="1" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" value="dispatch">
+          <mxGeometry relative="1" width="60" as="geometry">
+            <mxPoint x="100" y="152" as="sourcePoint" />
+            <mxPoint x="315" y="152" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dispatch-service" edge="1" parent="1" source="router-activation" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0.15;" target="service-activation" value="dispatch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="return-service" edge="1" parent="1" source="service-activation" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=0.85;" target="router-activation" value="return">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="self-call" edge="1" parent="1" source="router-activation" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;exitX=1;exitY=0.3;" target="router-self-activation" value="self call">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="263" />
+              <mxPoint x="380" y="290.03" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="alt" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;dashed=1;" value="alt" vertex="1">
+          <mxGeometry height="130" width="530" x="120" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-if" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[if condition]" vertex="1">
+          <mxGeometry height="30" width="80" x="120" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-separator" parent="1" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;dashed=1;" value="" vertex="1">
+          <mxGeometry height="8" width="530" x="120" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="alt-else" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[else]" vertex="1">
+          <mxGeometry height="30" width="60" x="120" y="324" as="geometry" />
+        </mxCell>
+        <mxCell id="loop" parent="1" style="shape=umlFrame;whiteSpace=wrap;html=1;pointerEvents=0;dashed=1;" value="loop" vertex="1">
+          <mxGeometry height="116" width="710" x="120" y="414" as="geometry" />
+        </mxCell>
+        <mxCell id="loop-condition" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="[for each ...]" vertex="1">
+          <mxGeometry height="30" width="80" x="120" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatch-repository" edge="1" parent="1" source="router-activation" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=0;entryY=0.2;" target="repository-activation" value="dispatch">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="return-repository" edge="1" parent="1" source="repository-activation" style="html=1;verticalAlign=bottom;endArrow=open;dashed=1;endSize=8;curved=0;rounded=0;exitX=0;exitY=0.8;entryX=1;entryY=0.85;" target="router-activation" value="return">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="note" parent="1" style="shape=note;size=20;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;" value="Note" vertex="1">
+          <mxGeometry height="50" width="100" x="810" y="324" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
