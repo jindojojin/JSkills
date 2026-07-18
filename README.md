@@ -9,6 +9,7 @@ Personal collection of portable agent skills. The first group, `drawio`, contain
 | `drawio/drawio_erd` | `drawio-erd` | Entity-relationship diagrams |
 | `drawio/drawio_sequence_diagram` | `drawio-sequence-diagram` | UML sequence diagrams |
 | `drawio/drawio_class_diagram` | `drawio-class-diagram` | UML class diagrams |
+| `drawio/drawio_flow_diagram` | `drawio-flow-diagram` | Process and decision flow diagrams |
 
 The underscore folder prefix follows this repository's naming convention. The frontmatter uses portable hyphenated skill names required by the Agent Skills format.
 

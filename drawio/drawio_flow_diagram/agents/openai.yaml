@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io Flow Diagram"
+  short_description: "Create editable flow diagrams with Draw.io MCP."
+  default_prompt: "Create a flow diagram for this process using Draw.io MCP."
