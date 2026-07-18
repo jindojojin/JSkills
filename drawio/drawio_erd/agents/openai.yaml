@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io ERD"
+  short_description: "Create editable entity-relationship diagrams with Draw.io MCP."
+  default_prompt: "Create an ERD for my database using Draw.io MCP."

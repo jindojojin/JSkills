@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io Sequence Diagram"
+  short_description: "Create editable sequence diagrams with Draw.io MCP."
+  default_prompt: "Create a sequence diagram for this interaction using Draw.io MCP."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Draw.io Class Diagram"
+  short_description: "Create editable UML class diagrams with Draw.io MCP."
+  default_prompt: "Create a UML class diagram for this design using Draw.io MCP."
