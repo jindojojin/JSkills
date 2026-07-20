@@ -8,7 +8,7 @@ param(
 )
 
 $RepoRoot = Split-Path -Parent $PSScriptRoot
-$SkillsRoot = Join-Path $RepoRoot 'drawio'
+$SkillsRoot = Join-Path $RepoRoot 'skills'
 $AvailableSkills = @(Get-ChildItem -LiteralPath $SkillsRoot -Directory | Sort-Object Name)
 if ($AvailableSkills.Count -eq 0) { throw 'No skills found.' }
 

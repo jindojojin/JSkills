@@ -1,15 +1,16 @@
 # JSkills
 
-Personal collection of portable agent skills. The first group, `drawio`, contains editable diagram workflows that use an available Draw.io MCP server.
+Personal collection of portable agent skills. The first group, `skills`, contains editable workflow skills that use available MCP tooling when needed.
 
 ## Skills
 
 | Folder | Skill name | Purpose |
 | --- | --- | --- |
-| `drawio/drawio_erd` | `drawio-erd` | Entity-relationship diagrams |
-| `drawio/drawio_sequence_diagram` | `drawio-sequence-diagram` | UML sequence diagrams |
-| `drawio/drawio_class_diagram` | `drawio-class-diagram` | UML class diagrams |
-| `drawio/drawio_flow_diagram` | `drawio-flow-diagram` | Process and decision flow diagrams |
+| `skills/drawio_erd` | `drawio-erd` | Entity-relationship diagrams |
+| `skills/drawio_sequence_diagram` | `drawio-sequence-diagram` | UML sequence diagrams |
+| `skills/drawio_class_diagram` | `drawio-class-diagram` | UML class diagrams |
+| `skills/drawio_flow_diagram` | `drawio-flow-diagram` | Process and decision flow diagrams |
+| `skills/api_documentation` | `api-documentation` | Grouped API documentation in Markdown |
 
 The underscore folder prefix follows this repository's naming convention. The frontmatter uses portable hyphenated skill names required by the Agent Skills format.
 
